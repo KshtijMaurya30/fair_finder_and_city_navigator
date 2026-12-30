@@ -1,4 +1,4 @@
-# 🎡 Fair Finder and City Navigator
+# Fair Finder and City Navigator - Lucknow
 
 A web-based project designed to help users explore fairs and discover city destinations through a simple and user-friendly interface.
 
@@ -69,7 +69,7 @@ This project includes integration points for OpenAI and Google Custom Search.
 
 ## 🌐 Live Demo
 
-Coming Soon!
+-LiveDemo:[@FairFinder&CityNavigator-Lucknow](https://fair-finder-and-city-navigator.netlify.app/)
 
 ## 👨‍💻 Developer
 
