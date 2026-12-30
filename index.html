@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+  body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:url('welcome-sign-letters-with-blue-sky-background-welcome-banner-greeting-card-vector.jpg') center/cover no-repeat;
+    overflow:hidden;
+  }
+  .overlay{
+    position:absolute;
+    top:0;left:0;width:100%;height:100%;
+    background:rgba(113, 84, 219, 0.4);
+  }
+  .content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    animation:fadeIn 2s ease-in-out forwards;
+    color:#000000;
+  }
+  .content h2{
+    font-size:3rem; /* ↑ बड़ा किया */
+    font-weight:700;
+    margin-bottom:10px;
+    letter-spacing:1px;
+    text-shadow:0 0 15px rgba(255,255,255,0.5);
+  }
+  .content h1{
+    font-size:6rem; /* ↑ बड़ा किया */
+    font-weight:800;
+    background:linear-gradient(270deg, #db6666, #00ff00, #0000ff, #ff00ff, #00ffff, #ffff00);
+    background-size:1200% 1200%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:rgbMove 10s ease infinite;
+    text-shadow:0 0 20px rgba(255,255,255,0.3);
+    margin-top:5px;
+  }
+  .content button{
+    margin-top:40px;
+    padding:15px 40px;
+    font-size:22px;
+    font-weight:600;
+    color:#000000;
+    background:linear-gradient(90deg,#6d5dfc,#00bcd4);
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+    position:relative;
+    overflow:hidden;
+    animation:glow 3s infinite alternate;
+    transition:transform 0.3s;
+  }
+  .content button:hover{
+    transform:scale(1.1);
+  }
+
+  /* Animations */
+  @keyframes fadeIn{
+    from{opacity:0;transform:translateY(-30px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+  @keyframes rgbMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+  }
+  @keyframes glow{
+    0%{box-shadow:0 0 10px #6d5dfc, 0 0 20px #00bcd4;}
+    50%{box-shadow:0 0 20px #00bcd4, 0 0 40px #6d5dfc;}
+    100%{box-shadow:0 0 10px #6d5dfc, 0 0 20px #00bcd4;}
+  }
+</style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="content">
+    <!-- Website name -->
+    <h2>Fare Finder – City Navigator</h2>
+    <h1>WELCOME</h1>
+    <button onclick="window.location.href='finder.html'">Let’s Go</button>
+  </div>
+</body>
+</html>
